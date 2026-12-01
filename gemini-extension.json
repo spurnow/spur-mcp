@@ -1,0 +1,12 @@
+{
+  "name": "spur",
+  "version": "1.0.0",
+  "description": "Run WhatsApp broadcasts, segments, templates, contacts and customer conversations in your Spur workspace.",
+  "mcpServers": {
+    "spur": {
+      "url": "https://api.spurnow.com/mcp",
+      "type": "http"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

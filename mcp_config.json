@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "spur": {
+      "url": "https://api.spurnow.com/mcp"
+    }
+  }
+}

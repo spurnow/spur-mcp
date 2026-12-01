@@ -1,0 +1,19 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "spur",
+  "displayName": "Spur",
+  "version": "1.0.0",
+  "description": "Run WhatsApp broadcasts, segments, templates, contacts and customer conversations in your Spur workspace.",
+  "logo": "./assets/logo.png",
+  "author": {
+    "name": "Spur",
+    "email": "support@spurnow.com",
+    "url": "https://www.spurnow.com"
+  },
+  "homepage": "https://www.spurnow.com/mcp",
+  "suggestedPrompts": [
+    "Compare my last 5 WhatsApp broadcasts on delivery, read and click rates, cost and revenue.",
+    "List today's unread customer conversations that still need a reply from my team.",
+    "How many Shopify customers ordered once but not in the last 60 days?"
+  ]
+}
