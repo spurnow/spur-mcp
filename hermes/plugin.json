@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "spur",
+  "version": "1.0.0",
+  "description": "Spur is a multi-channel AI agent for marketing and customer support. From Hermes, run WhatsApp broadcasts to segments, write and submit WhatsApp templates, answer and close inbox conversations across WhatsApp, Instagram, Messenger, live chat and email, manage contacts and segments (Spur and Shopify), import contacts from CSV, build WhatsApp forms for your AI agent, and read broadcast analytics.",
+  "author": {
+    "name": "Spur",
+    "url": "https://www.spurnow.com"
+  },
+  "homepage": "https://www.spurnow.com/mcp/quickstart",
+  "repository": "https://github.com/spurnow/spur-mcp",
+  "keywords": [
+    "spur",
+    "whatsapp",
+    "whatsapp-business",
+    "broadcasts",
+    "instagram",
+    "customer-support",
+    "inbox",
+    "crm",
+    "marketing",
+    "shopify",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "spur": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

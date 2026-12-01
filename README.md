@@ -22,6 +22,15 @@ gemini extensions install https://github.com/spurnow/spur-mcp
 
 Then run `/mcp auth spur` and sign in.
 
+Hermes Agent (needs Node.js for the sign-in, see [hermes/](./hermes)):
+
+```bash
+hermes plugins install spurnow/spur-mcp/hermes --no-enable
+hermes plugins enable spur
+```
+
+Then start a new session and sign in when your browser opens.
+
 Any other MCP client: add a remote HTTP server with the URL `https://api.spurnow.com/mcp`.
 
 ## What you can do
