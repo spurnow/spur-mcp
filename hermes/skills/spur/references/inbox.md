@@ -30,6 +30,16 @@ Spur's inbox holds conversations from WhatsApp, Instagram, Messenger, live chat 
   `raw.directSend.unavailable`, nothing was sent and the error says why. If it carries `ambiguous` or
   `accepted`, the customer may have it already: never send again.
 
+## Assignment
+
+- `conversation_assignee_get` shows which teammate a chat, group or email thread is assigned to. `null`
+  means nobody.
+- `conversation_reassign` assigns it to a teammate by their Spur user id. Spur has no tool that lists
+  teammates, so use an id from an earlier result (for example `assignedAgent.id` on another
+  conversation). Never guess an id.
+- Reassigning a closed chat or group reopens it, and assigning a person pauses the AI agent on that chat.
+  Tell the user both before you do it.
+
 ## Housekeeping
 
 - `conversation_note_create` adds an internal note. Customers never see notes; teammates do.
