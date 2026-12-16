@@ -2,7 +2,7 @@
 name: spur
 description: Run a Spur workspace from Hermes with the Spur MCP tools. Spur is a multi-channel AI agent for marketing and customer support. Covers WhatsApp broadcasts and their analytics, WhatsApp message templates, the shared inbox (WhatsApp, Instagram, Messenger, live chat and email), single messages and Direct Send, contacts, custom fields, CSV contact imports, Spur and Shopify segments, and WhatsApp forms for the Spur AI agent. Use it WHENEVER the user wants to message a customer, send or schedule a broadcast, check how a broadcast did, write or submit a WhatsApp template, read or answer conversations, leave an internal note, assign a chat to a teammate, close or reopen a chat, find, add, tag or delete contacts, import a contact list, build an audience or segment, or make a WhatsApp form. Trigger it for short asks too, like "reply to Priya", "send this to everyone who ordered last month", "how did yesterday's broadcast do", "close that chat".
 metadata:
-  last-updated: "2026-12-15"
+  last-updated: "2026-12-16"
 ---
 
 # Spur
@@ -24,7 +24,7 @@ If more than 30 days have passed since `last-updated`, tell the user the skill m
 | Import a list | `customer_import_csv_validate`, `customer_import_csv_start`, `customer_import_csv_status`, `customer_import_csv_clear` |
 | Spur segments | `segment_filters_catalog`, `segment_validate`, `segment_create`, `segment_update`, `segment_size`, `segment_search`, `segment_delete` |
 | Shopify segments | `shopify_segment_query_reference`, `shopify_segment_validate`, `shopify_segment_create`, `shopify_segment_update`, `shopify_segment_sync`, `shopify_segment_delete` |
-| WhatsApp templates | `template_search`, `template_requirements`, `template_create_draft`, `template_update_draft`, `whatsapp_template_media_upload`, `template_submit_for_review`, `template_refresh`, `template_delete` |
+| WhatsApp templates | `template_search`, `template_requirements`, `template_category_guidelines`, `template_create_draft`, `template_update_draft`, `whatsapp_template_media_upload`, `template_submit_for_review`, `template_refresh`, `template_delete` |
 | Broadcasts | `broadcast_create`, `broadcast_update`, `broadcast_launch`, `broadcast_search`, `whatsapp_media_upload` |
 | Broadcast results | `broadcast_analytics`, `broadcast_overview_stats`, `broadcast_recipients` |
 | WhatsApp forms | `whatsapp_form_requirements`, `whatsapp_form_search`, `whatsapp_form_create_draft`, `whatsapp_form_update_draft`, `whatsapp_form_preview`, `whatsapp_form_send_test`, `whatsapp_form_publish`, `whatsapp_form_copy`, `whatsapp_form_deprecate`, `whatsapp_form_responses`, `ai_agent_form_attach`, `ai_agent_form_detach` |

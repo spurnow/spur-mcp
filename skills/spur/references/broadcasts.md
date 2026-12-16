@@ -36,7 +36,8 @@ right way to message more than one person.
   `example.header_handle`. A URL or media id there is refused at submission.
 - Marketing templates must carry an opt-out line, for example "Send STOP to stop receiving marketing
   messages."
-- Meta decides the category (marketing, utility, authentication). Do not promise the user a category.
+- Meta decides the category (marketing, utility, authentication). Read `template_category_guidelines`
+  before you pick one and write the copy. Do not promise the user a category.
 - `template_submit_for_review` sends it to Meta. Review usually takes minutes, sometimes longer.
   `template_refresh` pulls the latest status from Meta.
 

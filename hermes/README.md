@@ -71,7 +71,7 @@ Put `SPUR_API_KEY=...` in `~/.hermes/.env`. The key works like a password for yo
 
 ## Tools
 
-62 tools. Hermes asks you before each one, as described above. "Changes things" marks the tools that send messages or create, change or delete something in your workspace.
+63 tools. Hermes asks you before each one, as described above. "Changes things" marks the tools that send messages or create, change or delete something in your workspace.
 
 | Area | Tools | Changes things |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ Put `SPUR_API_KEY=...` in `~/.hermes/.env`. The key works like a password for yo
 | Spur segments | `segment_create`, `segment_update`, `segment_delete` | Yes |
 | Shopify segments | `shopify_segment_query_reference`, `shopify_segment_validate` | No |
 | Shopify segments | `shopify_segment_create`, `shopify_segment_update`, `shopify_segment_delete`, `shopify_segment_sync` | Yes |
-| Templates | `template_search`, `template_requirements` | No |
+| Templates | `template_search`, `template_requirements`, `template_category_guidelines` | No |
 | Templates | `template_create_draft`, `template_update_draft`, `whatsapp_template_media_upload`, `template_submit_for_review`, `template_refresh`, `template_delete` | Yes |
 | Broadcasts | `broadcast_search`, `broadcast_analytics`, `broadcast_overview_stats`, `broadcast_recipients` | No |
 | Broadcasts | `broadcast_create`, `broadcast_update`, `broadcast_launch` | Yes |
