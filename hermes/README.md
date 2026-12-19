@@ -8,7 +8,7 @@ This folder is the Hermes Agent package: `plugin.json`, `mcp.json` and one skill
 
 ## Install
 
-You need Hermes Agent 0.21.6 or newer, Node.js 20.18.1 or newer with `npx` on your `PATH`, and a Spur account ([spur.new](https://spur.new)) with your channels connected in the Spur app.
+You need Hermes Agent 1.0 or newer and a Spur account ([spur.new](https://spur.new)) with your channels connected in the Spur app.
 
 From the Hermes plugin catalog:
 
@@ -24,16 +24,22 @@ hermes plugins install spurnow/spur-mcp/hermes --no-enable
 hermes plugins enable spur
 ```
 
-Start a new session. The first time the server starts, your browser opens the Spur sign-in page. Sign in, pick the workspace Hermes should work in, and approve. The token is kept and refreshed, so you sign in once. If the tools don't show up after you sign in, run `/reload-mcp`. If no page opens, delete `~/.mcp-auth` and start a session again.
+Then sign in:
+
+```bash
+hermes mcp login spur
+```
+
+Your browser opens the Spur sign-in page. Sign in, pick the workspace Hermes should work in, and approve. Hermes keeps the token and refreshes it, so you sign in once. You can also sign in or out from the `/mcp` picker. If the tools don't show up after you sign in, run `/reload-mcp`. On a terminal without a browser, run `hermes mcp login spur --flow device` instead.
 
 One sign-in reaches one Spur workspace. To switch workspaces, sign in again and pick the other one.
 
 ### Before you install
 
 - Every tool call goes to `api.spurnow.com` and acts on the Spur workspace you picked, with the same reach as an API key for that workspace. The server decides the tool set at runtime, so the pinned commit doesn't cover it.
-- `plugin.json` marks the server `untrusted`. Hermes asks before every tool the server doesn't mark read-only, and refuses those tools in cron and other unattended runs. That covers sending messages, launching broadcasts, submitting templates to Meta, publishing forms, editing or deleting contacts, segments and templates, and importing contacts.
+- `plugin.json` marks the server `untrusted`, so Hermes asks you to approve each Spur tool before it runs, read-only ones included, and keeps the approval for that session. Because every tool needs an approval, Spur tools don't run in cron jobs or other unattended runs.
 - Messages and broadcasts go to real customers from your own WhatsApp number, Instagram account, Facebook page or mailbox, and cannot be recalled. WhatsApp template and conversation charges from Meta apply as they do in the Spur app.
-- `mcp.json` runs the pinned `mcp-remote@0.1.49` through `npx`, which downloads it from npm on first use. It opens a local callback port for the sign-in and stores the OAuth tokens in `~/.mcp-auth`.
+- `mcp.json` declares a Streamable HTTP server, so Hermes' own MCP client connects and signs in. Nothing is downloaded or run, and Hermes stores the OAuth token.
 - The package ships no code of its own, reads no other files, environment variables or credentials, and sends no telemetry.
 
 ### Without a browser
@@ -65,13 +71,13 @@ Put `SPUR_API_KEY=...` in `~/.hermes/.env`. The key works like a password for yo
 
 ## Tools
 
-60 tools. "Asks first" means Hermes asks you before the call, because the server does not mark it read-only.
+63 tools. Hermes asks you before each one, as described above. "Changes things" marks the tools that send messages or create, change or delete something in your workspace.
 
-| Area | Tools | Asks first |
+| Area | Tools | Changes things |
 | --- | --- | --- |
 | Channels | `channels_list` | No |
-| Inbox | `conversation_search`, `conversation_messages` | No |
-| Inbox | `conversation_note_create`, `conversation_close`, `conversation_reopen` | Yes |
+| Inbox | `conversation_search`, `conversation_messages`, `conversation_assignee_get` | No |
+| Inbox | `conversation_note_create`, `conversation_reassign`, `conversation_close`, `conversation_reopen` | Yes |
 | Messages | `message_send`, `direct_send`, `whatsapp_media_upload` | Yes |
 | Contacts | `contact_search`, `contact_tag_search`, `custom_field_list` | No |
 | Contacts | `contact_create`, `contact_update`, `contact_delete`, `custom_field_create` | Yes |
@@ -81,7 +87,7 @@ Put `SPUR_API_KEY=...` in `~/.hermes/.env`. The key works like a password for yo
 | Spur segments | `segment_create`, `segment_update`, `segment_delete` | Yes |
 | Shopify segments | `shopify_segment_query_reference`, `shopify_segment_validate` | No |
 | Shopify segments | `shopify_segment_create`, `shopify_segment_update`, `shopify_segment_delete`, `shopify_segment_sync` | Yes |
-| Templates | `template_search`, `template_requirements` | No |
+| Templates | `template_search`, `template_requirements`, `template_category_guidelines` | No |
 | Templates | `template_create_draft`, `template_update_draft`, `whatsapp_template_media_upload`, `template_submit_for_review`, `template_refresh`, `template_delete` | Yes |
 | Broadcasts | `broadcast_search`, `broadcast_analytics`, `broadcast_overview_stats`, `broadcast_recipients` | No |
 | Broadcasts | `broadcast_create`, `broadcast_update`, `broadcast_launch` | Yes |

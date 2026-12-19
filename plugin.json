@@ -3,7 +3,7 @@
   "name": "spur",
   "displayName": "Spur",
   "version": "1.0.0",
-  "description": "Run WhatsApp broadcasts, segments, templates, contacts and customer conversations in your Spur workspace.",
+  "description": "Run WhatsApp broadcasts, templates, segments, contacts and inbox conversations across WhatsApp, Instagram, Messenger, live chat and email in Spur.",
   "logo": "./assets/logo.png",
   "author": {
     "name": "Spur",
@@ -11,6 +11,18 @@
     "url": "https://www.spurnow.com"
   },
   "homepage": "https://www.spurnow.com/mcp",
+  "repository": "https://github.com/spurnow/spur-mcp",
+  "license": "MIT",
+  "keywords": [
+    "spur",
+    "whatsapp",
+    "whatsapp-business",
+    "broadcasts",
+    "instagram",
+    "customer-support",
+    "shopify",
+    "mcp"
+  ],
   "suggestedPrompts": [
     "Compare my last 5 WhatsApp broadcasts on delivery, read and click rates, cost and revenue.",
     "List today's unread customer conversations that still need a reply from my team.",

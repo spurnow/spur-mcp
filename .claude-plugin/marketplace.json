@@ -1,0 +1,15 @@
+{
+  "name": "spurnow",
+  "description": "Spur's plugin for Claude Code: your Spur workspace (WhatsApp, Instagram, Messenger, live chat and email) in Claude.",
+  "owner": {
+    "name": "Spur",
+    "email": "support@spurnow.com"
+  },
+  "plugins": [
+    {
+      "name": "spur",
+      "source": "./",
+      "description": "Run WhatsApp broadcasts, templates, segments, contacts and inbox conversations across WhatsApp, Instagram, Messenger, live chat and email in Spur."
+    }
+  ]
+}

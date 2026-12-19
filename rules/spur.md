@@ -1,3 +1,7 @@
+---
+trigger: always_on
+---
+
 # Spur
 
 Spur is a multi-channel AI agent for marketing and customer support on WhatsApp, Instagram, Facebook Messenger, live chat and email. These tools read and change data in the Spur workspace the user approved at sign-in.
