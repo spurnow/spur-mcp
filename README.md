@@ -93,8 +93,8 @@ You need a Spur account ([spur.new](https://spur.new)) with at least one channel
 | Files | Used by |
 | --- | --- |
 | `.claude-plugin/`, `skills/` | Claude Code |
-| `.cursor-plugin/`, `assets/logo.svg` | Cursor |
-| `plugin.json`, `mcp_config.json`, `rules/`, `skills/`, `assets/logo.png` | Antigravity |
+| `.cursor-plugin/` and the SVG logo in `assets/` | Cursor |
+| `plugin.json`, `mcp_config.json`, `rules/`, `skills/` and the PNG logo in `assets/` | Antigravity |
 | `gemini-extension.json`, `gemini/GEMINI.md` | Gemini CLI |
 | `hermes/` | Hermes Agent |
 | `server.json`, `.github/workflows/publish-mcp.yml` | The official MCP Registry |
