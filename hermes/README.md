@@ -30,7 +30,7 @@ Then sign in:
 hermes mcp login spur
 ```
 
-Your browser opens the Spur sign-in page. Sign in, pick the workspace Hermes should work in, and approve. Hermes keeps the token and refreshes it, so you sign in once. You can also sign in or out from the `/mcp` picker. If the tools don't show up after you sign in, run `/reload-mcp`. On a terminal without a browser, run `hermes mcp login spur --flow device` instead.
+Your browser opens the Spur sign-in page. Sign in, pick the workspace Hermes should work in, and approve. Hermes keeps the token and refreshes it, so you sign in once. You can also sign in or out from the `/mcp` picker. If the tools don't show up after you sign in, run `/reload-mcp`.
 
 One sign-in reaches one Spur workspace. To switch workspaces, sign in again and pick the other one.
 
