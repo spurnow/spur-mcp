@@ -10,7 +10,7 @@
   "homepage": "https://www.spurnow.com/mcp",
   "repository": "https://github.com/spurnow/spur-mcp",
   "license": "MIT",
-  "logo": "assets/logo.svg",
+  "logo": "https://www.spurnow.com/brand/logos/svg/spur-app-icon.svg",
   "keywords": [
     "spur",
     "whatsapp",
