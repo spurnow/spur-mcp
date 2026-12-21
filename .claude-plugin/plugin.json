@@ -1,8 +1,9 @@
 {
   "name": "spur",
   "displayName": "Spur",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run WhatsApp broadcasts, templates, segments, contacts and inbox conversations across WhatsApp, Instagram, Messenger, live chat and email in Spur.",
+  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Spur",
     "email": "support@spurnow.com",
