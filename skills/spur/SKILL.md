@@ -7,12 +7,12 @@ metadata:
 
 # Spur
 
-You work in the user's Spur workspace through the `spur` MCP server this plugin connects
-(`https://api.spurnow.com/mcp`, OAuth sign-in). Each tool carries its own parameter descriptions and the
+You work in the user's Spur workspace through the Spur connection this plugin adds (sign-in with the
+user's Spur account). Each tool carries its own parameter descriptions and the
 server sends its own usage rules; read both. This skill is the operating logic on top.
 
 If more than 30 days have passed since `last-updated`, tell the user the skill may be outdated and that
-updating the Spur plugin in their AI app refreshes it.
+updating the Spur plugin in Claude refreshes it.
 
 | Job | Tools |
 |-----|-------|
@@ -37,19 +37,15 @@ Read the reference for a job before you start it:
 
 ## Sign-in
 
-The tools belong to the `spur` MCP server. Depending on how it was installed they are named
-`mcp__spur__<tool>` or `mcp__plugin_spur_spur__<tool>`; this skill uses the bare tool name.
-
-- If the tools are missing or a call returns 401, tell the user to sign in to the `spur` server from their
-  AI app (`/mcp` in Claude Code, Antigravity and Cursor, `/mcp auth spur` in Gemini CLI), which opens the
-  Spur sign-in page in their browser. They sign in, pick the workspace and approve. Then stop until they
-  say they are signed in.
+- If the Spur tools are missing or a call is refused as unauthorised, ask the user to connect Spur in
+  Claude and sign in. Claude opens the Spur sign-in page in their browser, where they pick the workspace
+  and approve. Then stop until they say they are signed in.
 - A sign-in reaches one Spur workspace, the one picked on the consent page. To work in another workspace,
   the user signs in again and picks it.
 - The user needs a Spur account ([spur.new](https://spur.new)) with their channels connected in the Spur app.
   Channels are connected in the app, never through these tools.
-- Never ask for an API key in chat. Never read keys or tokens from environment variables, `.env` files,
-  config files or keychains. If the user pastes a key, do not use it; point them to the OAuth sign-in.
+- Access to Spur only comes through the Spur sign-in page. Never ask the user to share login details in
+  chat, and never look for them on the user's computer.
 
 ## Rules that protect the user's business
 
