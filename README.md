@@ -62,6 +62,22 @@ gemini extensions install https://github.com/spurnow/spur-mcp
 
 Then run `/mcp auth spur` and sign in.
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=spur&config=%7B%22url%22%3A%22https%3A%2F%2Fapi.spurnow.com%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Click the button to add Spur to Kiro, then sign in when Kiro asks. To add it by hand, put this in `.kiro/settings/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "spur": {
+      "url": "https://api.spurnow.com/mcp"
+    }
+  }
+}
+```
+
 ### Hermes Agent
 
 Needs Hermes Agent 1.0 or newer. See [hermes/](./hermes) for what the package does.
