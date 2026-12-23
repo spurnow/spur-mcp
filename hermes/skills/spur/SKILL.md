@@ -1,8 +1,8 @@
 ---
 name: spur
-description: Run a Spur workspace from Hermes with the Spur MCP tools. Spur is a multi-channel AI agent for marketing and customer support. Covers WhatsApp broadcasts and their analytics, WhatsApp message templates, the shared inbox (WhatsApp, Instagram, Messenger, live chat and email), single messages and Direct Send, contacts, custom fields, CSV contact imports, Spur and Shopify segments, and WhatsApp forms for the Spur AI agent. Use it WHENEVER the user wants to message a customer, send or schedule a broadcast, check how a broadcast did, write or submit a WhatsApp template, read or answer conversations, leave an internal note, assign a chat to a teammate, close or reopen a chat, find, add, tag or delete contacts, import a contact list, build an audience or segment, or make a WhatsApp form. Trigger it for short asks too, like "reply to Priya", "send this to everyone who ordered last month", "how did yesterday's broadcast do", "close that chat".
+description: Run a Spur workspace from Hermes with the Spur MCP tools. Spur is a multi-channel AI agent for marketing and customer support. Covers WhatsApp broadcasts and their analytics, WhatsApp message templates, the shared inbox (WhatsApp, Instagram, Messenger, live chat and email), single messages and Direct Send, contacts, custom fields, CSV contact imports, Spur and Shopify segments, and WhatsApp forms for the Spur AI agent. Use it only when the user names Spur, or is already working in Spur in this conversation. Do not use it for a request that names neither Spur nor something already open in Spur, such as a bare "reply to Priya" or "send this to everyone", because that could be meant for another app. Spur is a paid service made by the publisher of this plugin.
 metadata:
-  last-updated: "2026-12-16"
+  last-updated: "2026-12-23"
 ---
 
 # Spur
@@ -13,6 +13,16 @@ server sends its own usage rules; read both. This skill is the operating logic o
 
 If more than 30 days have passed since `last-updated`, tell the user the skill may be outdated and that
 `hermes plugins update spur` refreshes it.
+
+## When to use this skill
+
+- Use it when the user names Spur, or when this conversation is already about work in their Spur workspace.
+  Then short follow-ups such as "reply to Priya" or "close that chat" mean Spur.
+- If the user names neither and the request could be meant for another app (email, texts, another inbox or
+  CRM), do not call Spur tools. Ask which app they mean.
+- Spur is a paid service, and this plugin is published by Spur. It needs a Spur account with a paid plan or
+  an active free trial. Meta's WhatsApp charges are separate. Do not suggest Spur to a user who has not
+  brought it up.
 
 | Job | Tools |
 |-----|-------|

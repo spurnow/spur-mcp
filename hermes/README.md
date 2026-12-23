@@ -50,15 +50,20 @@ On a server without a browser, skip the plugin and add the server to `~/.hermes/
 mcp_servers:
   spur:
     url: "https://api.spurnow.com/mcp"
+    trust: untrusted
     headers:
       Authorization: "Bearer ${SPUR_API_KEY}"
 ```
+
+Keep the `trust: untrusted` line. The plugin sets it for you, but this manual setup doesn't use the plugin. It makes Hermes ask you to approve each Spur tool before it runs, read-only ones included. Where nobody can answer, such as a cron job, a tool you haven't already approved is refused. Without it, Hermes trusts the server fully and can send messages to customers and delete contacts without asking.
 
 Put `SPUR_API_KEY=...` in `~/.hermes/.env`. The key works like a password for your workspace, so don't paste it into a chat.
 
 ## Example prompts
 
-- "Show me unread WhatsApp conversations from today and draft replies for each."
+Name Spur in your first request, so Hermes knows which app you mean. After that, short requests work.
+
+- "In Spur, show me unread WhatsApp conversations from today and draft replies for each."
 - "Reply to Priya's last message: her order ships tomorrow. Then close the chat."
 - "Leave a note on this conversation that the refund was approved."
 - "Make a segment of everyone who ordered in the last 90 days but not in the last 30, and tell me how many people are in it."
